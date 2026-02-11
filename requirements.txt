@@ -27,7 +27,7 @@ cloudpathlib==0.16.0
 confection==0.1.4
 contourpy==1.2.0
 coqpit==0.0.17
-cryptography==42.0.5
+cryptography==46.0.5
 cycler==0.12.1
 cymem==2.0.8
 Cython==3.0.10
